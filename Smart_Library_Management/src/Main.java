@@ -9,7 +9,6 @@ public class Main {
         Book b5 = new Book(104, "Database Systems", "Raghu", 500.0);
         Book b6 = new Book(105, "Computer Networks", "Andrew", 700.0);
 
-        // Task 1: Singly Linked List - Remove Duplicates
         System.out.println("TASK 1: Remove Duplicates");
 
         BookNode head = new BookNode(b1);
